@@ -8,8 +8,9 @@ This repository provides crystal structure files (CIF format) for various materi
 
 ## Dataset Contents
 
-### Target Materials
+### Materials
 - Fe3Si (_Fm-3m_)
+- Co3Sn2S2 (_R-3m_)
 
 
 ### Strain Conditions
@@ -56,6 +57,20 @@ CIF files follow this naming convention:
 This dataset is released under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
 
 ## Reference
+
+If you use data from this database in your research, we would appreciate it if you could cite the relevant paper(s) for the materials you used:
+
+- **Fe3Si**
+
+  S. Hogaki, S. Minami, T. Shimada, "Enhancement of nodal line-driven anomalous Nernst effect in Fe3Si by strain engineering" [Phys. Rev. Mat. 10, 025402 (2026).](https://doi.org/10.1103/7frg-rntw)
+
+- **Co3Sn2S2**
+
+  [TBA]
+
+
+
+
 
 ---
 
